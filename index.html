@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulator tolok R32</title>
+<meta name="description" content="Simulator interaktif Bahasa Melayu untuk belajar membaca tolok tekanan rendah R32: psi, bar, MPa dan suhu tepu, dengan latihan dan penilaian.">
+<meta name="theme-color" content="#04142c">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="bg"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="hx" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1c74d6"/><stop offset="1" stop-color="#08295c"/></linearGradient></defs></svg>
+<header><a href="#menu" aria-label="Simulator tolok tekanan rendah R32, kembali ke menu"><h1>Simulator tolok tekanan rendah R32</h1></a></header>
+<svg id="ptr" viewBox="0 0 104 104" hidden aria-hidden="true"><defs><radialGradient id="pg"><stop stop-color="#ff3ddc" stop-opacity=".9"/><stop offset=".55" stop-color="#ff3ddc" stop-opacity=".4"/><stop offset="1" stop-color="#ff3ddc" stop-opacity="0"/></radialGradient></defs><circle class="halo" cx="58" cy="58" r="46" fill="url(#pg)"/><path d="M0 0L64 30 45 42 88 85 85 88 42 45 30 64Z" fill="#ff1fd0" stroke="#fff" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="1.5"/><path d="M8 8L42 42 87 87" stroke="#ffd6f7" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="74" cy="74" r="30" fill="transparent"/></svg>
+<div id="app"><nav class="rail" id="L" aria-label="Modul 1 hingga 4"></nav>
+<main>
+<section id="panel" aria-label="Tolok">
+<svg id="dial" viewBox="-625 -625 1250 1330" role="img" aria-label="Muka tolok tekanan rendah dengan jarum"></svg>
+<div id="ctl">
+<div id="slide"><button id="dn" aria-label="Kurangkan 1 psi">−1</button><input id="press" type="range" min="0" max="350" step="1" aria-label="Tekanan dalam psi"><button id="up" aria-label="Tambah 1 psi">+1</button></div>
+<div class="row"><button id="zoom" aria-pressed="false">Zum jarum</button><button id="focus" aria-pressed="false">Skala R32 sahaja</button><button id="pt" aria-pressed="false">Anak panah penunjuk</button></div>
+<small>Lukisan latihan. Skala diukur daripada gambar muka tolok VALUE.</small>
+</div></section>
+<section id="view" aria-live="polite"></section>
+</main><nav class="rail" id="R" aria-label="Modul 5 hingga 8"></nav></div>
+<script src="data-pt.js"></script>
+<script src="app.js"></script></body></html>
